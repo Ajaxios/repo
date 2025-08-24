@@ -1,0 +1,14 @@
+E:\Projects\OWatch\repo\Owatch\bin\Debug\net9.0\Owatch.exe
+E:\Projects\OWatch\repo\Owatch\bin\Debug\net9.0\Owatch.deps.json
+E:\Projects\OWatch\repo\Owatch\bin\Debug\net9.0\Owatch.runtimeconfig.json
+E:\Projects\OWatch\repo\Owatch\bin\Debug\net9.0\Owatch.dll
+E:\Projects\OWatch\repo\Owatch\bin\Debug\net9.0\Owatch.pdb
+E:\Projects\OWatch\repo\Owatch\obj\Debug\net9.0\Owatch.GeneratedMSBuildEditorConfig.editorconfig
+E:\Projects\OWatch\repo\Owatch\obj\Debug\net9.0\Owatch.AssemblyInfoInputs.cache
+E:\Projects\OWatch\repo\Owatch\obj\Debug\net9.0\Owatch.AssemblyInfo.cs
+E:\Projects\OWatch\repo\Owatch\obj\Debug\net9.0\Owatch.csproj.CoreCompileInputs.cache
+E:\Projects\OWatch\repo\Owatch\obj\Debug\net9.0\Owatch.dll
+E:\Projects\OWatch\repo\Owatch\obj\Debug\net9.0\refint\Owatch.dll
+E:\Projects\OWatch\repo\Owatch\obj\Debug\net9.0\Owatch.pdb
+E:\Projects\OWatch\repo\Owatch\obj\Debug\net9.0\Owatch.genruntimeconfig.cache
+E:\Projects\OWatch\repo\Owatch\obj\Debug\net9.0\ref\Owatch.dll
