@@ -1,0 +1,9 @@
+- Das Programm speichert Logs von Dateiänderungen. Wenn man eine Datei umbenennt, Löscht, erstellt oder ändert wird dieser Log in einer Datenbank gespeichert. Die Logs werden mit einem Zeitstempel und Typ, Dateinamen und evtl zusätzlichen Informationen gespeichert.
+- Der Benutzer erhält die Wahl, das Programm beim Systemstart automatisch zu starten. Der Benutzer kann außerdem die Pfade verwalten, die getrackt werden sollen.
+- In einem GUI Kann der Nutzer das Tracking starten und stoppen. 
+- In der nächsten Version können die Logs grafisch dargestellt werden
+- Die Screentime des Programms wird außerdem getrackt - also in welchem Zeitpunkt das Programm aktiv war. Zusätzlich kann der User einstellen, ob das Programm auch die AFK Zeit tracken soll.
+- Bei jedem Stopp ODER Herunterfahren werden die gesammelten Daten in die Datenbank geschrieben
+- Bei einer Änderung werden die Daten in eine JSON Datei geschrieben damit der RAM nicht zu sehr ausgelastet wird.
+- Für später: mit Rest arbeiten um API Anbindung anzubieten?
+- Watchdog https://pythonhosted.org/watchdog/
